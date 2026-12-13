@@ -57,22 +57,23 @@ Project MM/
 
 The structure will continue to change as the project grows.
 
-## What's Next
+## Roadmap
 
-The next stages of Project MM will focus on expanding the financial system beyond accounts.
+Updated 13 December 2026.
 
-Planned features include:
+Existing account and transaction implementation is present. The old accounts-only summary is incomplete; transaction routes already implement create/read/update/delete. No new implementation is currently assigned by this roadmap.
 
-* Transaction management
-* Categories
-* Financial goals
-* Budgeting
-* Financial analytics
-* Better account management
-* Improved UI and UX
-* More complete API functionality
+### Now
 
-Eventually, the goal is to build a complete personal finance system rather than just a simple CRUD application.
+1. [Verify existing transaction and category flows before expanding scope](https://github.com/Nova391/Project-MM/issues/1) — Backend and frontend engineering. Definition of done and dependencies are in the issue.
+
+### Next
+
+1. [Define the next budgeting and goals increment from verified flows](https://github.com/Nova391/Project-MM/issues/2) — Product Manager with engineering. Start after the Now acceptance criteria are met; see the issue for dependencies.
+
+### Later
+
+Analytics, broader account management, API completeness and UI improvements remain ordered after the first validated budgeting/goals increment; no delivery dates or live assignment are implied.
 
 ## Why I Built It
 
@@ -84,9 +85,7 @@ There will probably be mistakes, rewrites, and bad decisions along the way — a
 
 ## Status
 
-🚧 **In active development**
-
-This project is still far from finished. The current version is mainly focused on establishing the core architecture and account management functionality.
+Planned improvements; no live implementation assignment is established by this roadmap. The feature list above is historical and will be reconciled by the transaction verification issue.
 
 ---
 
